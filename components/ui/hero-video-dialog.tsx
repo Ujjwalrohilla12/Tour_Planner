@@ -115,7 +115,7 @@ export function HeroVideoDialog({
             animate={{ opacity: 1 }}
             role="button"
             tabIndex={0}
-            onKeyDown={(e) => {
+            onKeyDown={(e: React.KeyboardEvent) => {
               if (e.key === "Escape" || e.key === "Enter" || e.key === " ") {
                 setIsVideoOpen(false)
               }
